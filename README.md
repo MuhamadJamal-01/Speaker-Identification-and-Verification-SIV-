@@ -1,2 +1,2 @@
-# Speaker-Identification-and-Verification-SIV-
-Speaker-Identification-and-Verification-SIV-within-low-resource-language-environment. 
+# Speaker-Identification-and-Verification-SIV-within-low-resource-language-environment
+Source code and training pipelines for text-independent Speaker Identification and Verification. Includes complete Python scripts for the Mel-CNN, Bi-LSTM, and deep ANN اand GMM and CNN-MFCC architectures evaluated on the Central Kurdish speech corpus. Designed for architecture replication and research reproducibility.
